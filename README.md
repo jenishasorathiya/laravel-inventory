@@ -1,59 +1,334 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📦 Laravel Inventory Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 📌 Overview
 
-## About Laravel
+A role-based Inventory Management System built with Laravel that helps organizations manage products, categories, stock, orders, users, notifications, and reporting.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+The system follows Laravel MVC architecture and demonstrates real-world business workflows including inventory tracking, stock adjustments, order processing, role-based access control, and activity monitoring.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🚀 Tech Stack
 
-## Learning Laravel
+* Laravel 12
+* PHP 8+
+* MySQL
+* Bootstrap 5
+* Blade Templates
+* Eloquent ORM
+* Laravel Notifications
+* JavaScript
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 👤 User Roles
 
-## Laravel Sponsors
+### Admin
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+* Full system access
+* Manage users
+* Manage categories
+* Manage products
+* Manage stock
+* Create and manage orders
+* View reports
+* Access activity logs
 
-### Premium Partners
+### Staff
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+* Limited access
+* View products
+* Create orders
+* View assigned data
+* Receive notifications
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🔐 User & Role Management
 
-## Code of Conduct
+### Features
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+* Login / Logout
+* User Registration
+* Forgot Password
+* Reset Password
+* Change Password
+* Role-based Middleware
+* Activate / Deactivate Users
+* Last Login Tracking
+* Role-based Dashboard
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 📊 Dashboard Module
 
-## License
+### Admin Dashboard
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+* Total Products
+* Total Categories
+* Total Orders
+* Low Stock Alerts
+* Daily Order Summary
+* Monthly Order Summary
+
+### Staff Dashboard
+
+* Product Count
+* My Orders Count
+* Low Stock Products
+
+---
+
+## 📂 Category Management
+
+### Features
+
+* Add Category
+* Edit Category
+* Delete Category
+* Enable / Disable Category
+* Category Status Tracking
+
+### Business Rules
+
+* Disabled categories cannot be used for new products
+* Categories with linked products cannot be deleted
+
+---
+
+## 📦 Product Management
+
+### Features
+
+* Add Product
+* Edit Product
+* Delete Product
+* Product Image Upload
+* Search & Filtering
+* Pagination
+* Active / Inactive Toggle
+
+### Business Rules
+
+* SKU must be unique
+* Inactive products cannot be ordered
+
+---
+
+## 📉 Stock Management
+
+### Features
+
+* Manual Stock Increase
+* Manual Stock Decrease
+* Stock History Logs
+* Stock Adjustment Service
+
+### Business Rules
+
+* Stock cannot become negative
+* Automatic stock deduction during order creation
+
+---
+
+## 🧾 Order Management
+
+### Features
+
+* Create Orders
+* Multiple Products per Order
+* Automatic Total Calculation
+* Order Details Page
+* Order Status Tracking
+
+### Order Status
+
+* Pending
+* Processing
+* Completed
+* Cancelled
+
+### Business Rules
+
+* Stock deducted automatically when order is created
+* Orders validated against available stock
+
+---
+
+## 🔔 Notification System
+
+### Features
+
+* Low Stock Alerts
+* Order Notifications
+* In-App Notifications
+* Mark as Read
+
+---
+
+## 📜 Activity Logs
+
+### Tracks
+
+* User Login
+* User Logout
+* Product Operations
+* Category Operations
+* Stock Adjustments
+* Order Creation
+* User Status Changes
+
+---
+
+## 📊 Reports Module (In Progress)
+
+### Planned Reports
+
+* Stock Report
+* Sales Report
+* Category-wise Report
+
+### Planned Exports
+
+* PDF Export
+* Excel Export
+
+---
+
+## 🛡 Security & Access Control
+
+### Features
+
+* Role-based Middleware
+* Permission-based Access Control
+* Session Protection
+* Activity Logging
+
+Example:
+
+```php
+Route::middleware('permission:create-product');
+```
+
+---
+
+## 🗄 Database Tables
+
+```text
+roles
+users
+password_resets
+
+categories
+products
+
+stock_logs
+
+orders
+order_items
+
+notifications
+
+settings
+
+activity_logs
+```
+
+---
+
+## 📷 Screenshots
+
+### 🔐 Login Page
+
+![Login Page](screenshots/login.png)
+
+---
+
+### 🔑 Change Password
+
+![Change Password](screenshots/change-password.png)
+
+---
+
+### 📊 Admin Dashboard
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+---
+
+### 👤 Staff Dashboard
+
+![Staff Dashboard](screenshots/user-dashboard.png)
+
+---
+
+### 📦 Product Management
+
+![Products](screenshots/products.png)
+
+---
+
+### 📂 Category Management
+
+![Categories](screenshots/categories.png)
+
+---
+
+### 🧾 Order Management
+
+![Orders](screenshots/orders.png)
+
+---
+
+### 📄 Order Details
+
+![Order Details](screenshots/order-detail.png)
+
+---
+
+### 📈 Sales Report
+
+![Sales Report](screenshots/sales-report.png)
+
+
+---
+
+## ⚙ Installation
+
+```bash
+git clone <repository-url>
+
+cd inventory-management
+
+composer install
+
+cp .env.example .env
+
+php artisan key:generate
+
+php artisan migrate
+
+php artisan db:seed
+
+php artisan storage:link
+
+php artisan serve
+```
+
+---
+
+## 📌 Future Enhancements
+
+* REST API Integration
+* Laravel Sanctum Authentication
+* Advanced Reporting Dashboard
+* Chart.js Analytics
+* Email Notifications
+* PDF & Excel Exports
+* Mobile App Support
+
+---
+
+## 👨‍💻 Author
+
+Built using Laravel to demonstrate enterprise-level inventory management workflows and role-based system architecture.
